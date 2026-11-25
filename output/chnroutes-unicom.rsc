@@ -66,7 +66,6 @@ add address=43.231.160.0/21 list=unicom
 add address=43.231.168.0/23 list=unicom
 add address=43.231.170.0/24 list=unicom
 add address=43.239.120.0/22 list=unicom
-add address=43.240.0.0/22 list=unicom
 add address=43.240.56.0/22 list=unicom
 add address=43.240.72.0/22 list=unicom
 add address=43.240.124.0/22 list=unicom
