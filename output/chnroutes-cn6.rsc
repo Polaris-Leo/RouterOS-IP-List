@@ -699,7 +699,9 @@ add address=2406:840:fedc::/48 list=cn6
 add address=2406:840:feed::/48 list=cn6
 add address=2406:840:fef2::/47 list=cn6
 add address=2406:840:fef4::/46 list=cn6
-add address=2406:840:fef8::/45 list=cn6
+add address=2406:840:fef8::/46 list=cn6
+add address=2406:840:fefc::/47 list=cn6
+add address=2406:840:fefe::/48 list=cn6
 add address=2406:840:ff00::/43 list=cn6
 add address=2406:840:ff80::/43 list=cn6
 add address=2406:1080::/48 list=cn6
@@ -1682,8 +1684,7 @@ add address=2a13:a5c3:f000::/40 list=cn6
 add address=2a13:a5c3:ff50::/44 list=cn6
 add address=2a13:a5c5::/48 list=cn6
 add address=2a13:aac4:f000::/44 list=cn6
-add address=2a13:b487:1200::/44 list=cn6
-add address=2a13:b487:1220::/43 list=cn6
+add address=2a13:b487:1200::/42 list=cn6
 add address=2a13:e5c0:ee02::/48 list=cn6
 add address=2a14:5f04::/30 list=cn6
 add address=2a14:67c1:b500::/40 list=cn6
