@@ -554,6 +554,7 @@ add address=103.216.252.0/24 list=telecom
 add address=103.218.216.0/22 list=telecom
 add address=103.219.28.0/22 list=telecom
 add address=103.219.32.0/21 list=telecom
+add address=103.219.100.0/23 list=telecom
 add address=103.219.176.0/22 list=telecom
 add address=103.219.184.0/22 list=telecom
 add address=103.220.52.0/22 list=telecom
@@ -1082,6 +1083,7 @@ add address=122.240.0.0/13 list=telecom
 add address=122.248.48.0/21 list=telecom
 add address=122.248.56.0/22 list=telecom
 add address=123.49.192.0/23 list=telecom
+add address=123.49.245.0/24 list=telecom
 add address=123.52.0.0/14 list=telecom
 add address=123.58.0.0/19 list=telecom
 add address=123.58.224.0/19 list=telecom
@@ -1407,7 +1409,6 @@ add address=203.12.95.0/24 list=telecom
 add address=203.13.81.0/24 list=telecom
 add address=203.15.0.0/20 list=telecom
 add address=203.15.114.0/24 list=telecom
-add address=203.25.52.0/24 list=telecom
 add address=203.25.208.0/20 list=telecom
 add address=203.32.48.0/23 list=telecom
 add address=203.32.68.0/23 list=telecom
@@ -1579,7 +1580,7 @@ add address=203.194.124.0/24 list=telecom
 add address=203.195.64.0/19 list=telecom
 add address=203.195.113.0/24 list=telecom
 add address=203.195.114.0/24 list=telecom
-add address=203.195.118.0/23 list=telecom
+add address=203.195.118.0/24 list=telecom
 add address=203.196.0.0/21 list=telecom
 add address=203.202.236.0/23 list=telecom
 add address=203.205.64.0/19 list=telecom
