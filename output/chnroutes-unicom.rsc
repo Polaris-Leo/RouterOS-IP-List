@@ -784,6 +784,7 @@ add address=123.4.0.0/14 list=unicom
 add address=123.8.0.0/13 list=unicom
 add address=123.49.192.0/23 list=unicom
 add address=123.49.195.0/24 list=unicom
+add address=123.49.196.0/24 list=unicom
 add address=123.58.0.0/20 list=unicom
 add address=123.58.32.0/23 list=unicom
 add address=123.58.34.0/24 list=unicom
@@ -1230,6 +1231,7 @@ add address=218.244.55.0/24 list=unicom
 add address=218.244.56.0/23 list=unicom
 add address=218.244.58.0/24 list=unicom
 add address=218.244.224.0/19 list=unicom
+add address=218.245.0.0/21 list=unicom
 add address=218.245.64.0/18 list=unicom
 add address=218.246.208.0/20 list=unicom
 add address=218.247.0.0/18 list=unicom
