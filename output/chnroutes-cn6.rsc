@@ -1,7 +1,7 @@
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=cn6]
 /ipv6 firewall address-list
 add address=2001:250::/30 list=cn6
-add address=2001:255::/32 list=cn6
+add address=2001:254::/31 list=cn6
 add address=2001:550:1601::/48 list=cn6
 add address=2001:678:53c::/48 list=cn6
 add address=2001:678:970::/48 list=cn6
@@ -553,6 +553,7 @@ add address=2406:840:680::/47 list=cn6
 add address=2406:840:6c1::/48 list=cn6
 add address=2406:840:710::/48 list=cn6
 add address=2406:840:800::/46 list=cn6
+add address=2406:840:806::/48 list=cn6
 add address=2406:840:841::/48 list=cn6
 add address=2406:840:842::/48 list=cn6
 add address=2406:840:860::/48 list=cn6
@@ -604,6 +605,7 @@ add address=2406:840:e302::/47 list=cn6
 add address=2406:840:e304::/48 list=cn6
 add address=2406:840:e306::/48 list=cn6
 add address=2406:840:e330::/44 list=cn6
+add address=2406:840:e57e::/48 list=cn6
 add address=2406:840:e600::/44 list=cn6
 add address=2406:840:e620::/47 list=cn6
 add address=2406:840:e80f::/48 list=cn6
@@ -664,7 +666,7 @@ add address=2406:840:fd9f::/48 list=cn6
 add address=2406:840:fda0::/48 list=cn6
 add address=2406:840:fdb0::/48 list=cn6
 add address=2406:840:fdc0::/48 list=cn6
-add address=2406:840:fe50::/48 list=cn6
+add address=2406:840:fe50::/47 list=cn6
 add address=2406:840:fe90::/46 list=cn6
 add address=2406:840:fe94::/48 list=cn6
 add address=2406:840:fe96::/47 list=cn6
@@ -1567,6 +1569,7 @@ add address=2a0a:d687:f008::/48 list=cn6
 add address=2a0b:2542:300::/40 list=cn6
 add address=2a0b:4340:97::/48 list=cn6
 add address=2a0b:4e07:230::/44 list=cn6
+add address=2a0b:a304::/30 list=cn6
 add address=2a0c:7880::/32 list=cn6
 add address=2a0c:7884::/32 list=cn6
 add address=2a0c:b641:571::/48 list=cn6
@@ -1574,6 +1577,7 @@ add address=2a0c:b641:573::/48 list=cn6
 add address=2a0c:e641:8000::/33 list=cn6
 add address=2a0d:2681::/33 list=cn6
 add address=2a0d:2901::/32 list=cn6
+add address=2a0d:88c4::/30 list=cn6
 add address=2a0d:c7c7:400::/38 list=cn6
 add address=2a0d:d941:800::/37 list=cn6
 add address=2a0e:15c1::/32 list=cn6
@@ -1634,13 +1638,10 @@ add address=2a0f:1cc5:1600::/44 list=cn6
 add address=2a0f:1cc5:1c01::/48 list=cn6
 add address=2a0f:1cc5:1c02::/48 list=cn6
 add address=2a0f:1cc5:1c20::/48 list=cn6
-add address=2a0f:1cc5:2000::/44 list=cn6
-add address=2a0f:1cc5:2020::/43 list=cn6
-add address=2a0f:1cc5:2040::/42 list=cn6
-add address=2a0f:1cc5:2080::/43 list=cn6
-add address=2a0f:1cc5:20a0::/44 list=cn6
+add address=2a0f:1cc5:2000::/40 list=cn6
 add address=2a0f:1cc5:2550::/48 list=cn6
-add address=2a0f:1cc5:2600::/40 list=cn6
+add address=2a0f:1cc5:2600::/41 list=cn6
+add address=2a0f:1cc5:2680::/42 list=cn6
 add address=2a0f:1cc5:3203::/48 list=cn6
 add address=2a0f:1cc5:3210::/44 list=cn6
 add address=2a0f:1cc5:3222::/48 list=cn6
@@ -1664,7 +1665,7 @@ add address=2a0f:1cc5:5800::/47 list=cn6
 add address=2a0f:1cc5:6400::/39 list=cn6
 add address=2a0f:1cc6:b112::/48 list=cn6
 add address=2a0f:1cc6:b130::/48 list=cn6
-add address=2a0f:1cc6:b210::/48 list=cn6
+add address=2a0f:1cc6:b210::/47 list=cn6
 add address=2a0f:1cc6:b271::/48 list=cn6
 add address=2a0f:1cc7:ff73::/48 list=cn6
 add address=2a0f:1e02::/31 list=cn6
@@ -1672,6 +1673,7 @@ add address=2a0f:1e04::/31 list=cn6
 add address=2a0f:1e82::/31 list=cn6
 add address=2a0f:1e85::/32 list=cn6
 add address=2a0f:1e87::/32 list=cn6
+add address=2a0f:2384::/30 list=cn6
 add address=2a0f:2701::/32 list=cn6
 add address=2a0f:2702::/31 list=cn6
 add address=2a0f:2704::/32 list=cn6
@@ -1683,6 +1685,7 @@ add address=2a0f:3042::/32 list=cn6
 add address=2a0f:31c0::/32 list=cn6
 add address=2a0f:31c2::/32 list=cn6
 add address=2a0f:31c6::/32 list=cn6
+add address=2a0f:4684::/30 list=cn6
 add address=2a0f:6280:1400::/41 list=cn6
 add address=2a0f:6280:1480::/44 list=cn6
 add address=2a0f:6280:14a0::/44 list=cn6
@@ -1696,14 +1699,16 @@ add address=2a0f:6284:4c60::/44 list=cn6
 add address=2a0f:6284:4c80::/43 list=cn6
 add address=2a0f:6284:4ca0::/44 list=cn6
 add address=2a0f:6284:4cc0::/43 list=cn6
+add address=2a0f:7304::/30 list=cn6
 add address=2a0f:85c1:bfe::/48 list=cn6
 add address=2a0f:9400:6110::/48 list=cn6
+add address=2a0f:a704::/30 list=cn6
 add address=2a10:ccc0:cc1::/48 list=cn6
 add address=2a10:ccc0:cc2::/48 list=cn6
 add address=2a10:ccc0:ccc::/48 list=cn6
+add address=2a10:fa80:13::/48 list=cn6
 add address=2a10:fa86:c000::/34 list=cn6
-add address=2a12:3fc6::/48 list=cn6
-add address=2a12:3fc6:2::/47 list=cn6
+add address=2a12:3fc6::/46 list=cn6
 add address=2a12:3fc6:4::/48 list=cn6
 add address=2a12:cb41:600::/48 list=cn6
 add address=2a12:cb41:c00::/40 list=cn6
