@@ -1276,9 +1276,6 @@ add address=180.184.160.0/20 list=telecom
 add address=180.184.176.0/21 list=telecom
 add address=180.184.184.0/22 list=telecom
 add address=180.184.224.0/19 list=telecom
-add address=180.186.38.0/23 list=telecom
-add address=180.186.40.0/22 list=telecom
-add address=180.186.44.0/24 list=telecom
 add address=180.188.16.0/20 list=telecom
 add address=180.188.32.0/20 list=telecom
 add address=180.210.213.0/24 list=telecom

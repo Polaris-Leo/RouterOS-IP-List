@@ -407,7 +407,6 @@ add address=43.248.108.0/22 list=novpn
 add address=43.248.112.0/21 list=novpn
 add address=43.248.128.0/20 list=novpn
 add address=43.248.184.0/21 list=novpn
-add address=43.248.196.0/22 list=novpn
 add address=43.248.200.0/21 list=novpn
 add address=43.248.232.0/22 list=novpn
 add address=43.248.244.0/22 list=novpn
@@ -456,7 +455,7 @@ add address=43.255.96.0/22 list=novpn
 add address=43.255.184.0/22 list=novpn
 add address=43.255.192.0/22 list=novpn
 add address=43.255.200.0/22 list=novpn
-add address=43.255.224.0/21 list=novpn
+add address=43.255.224.0/22 list=novpn
 add address=44.30.120.0/24 list=novpn
 add address=44.30.131.0/24 list=novpn
 add address=44.30.149.0/24 list=novpn
@@ -1529,7 +1528,6 @@ add address=103.239.68.0/22 list=novpn
 add address=103.239.152.0/22 list=novpn
 add address=103.239.184.0/22 list=novpn
 add address=103.239.192.0/22 list=novpn
-add address=103.239.204.0/22 list=novpn
 add address=103.239.224.0/22 list=novpn
 add address=103.239.244.0/22 list=novpn
 add address=103.240.16.0/22 list=novpn
@@ -1689,7 +1687,6 @@ add address=110.120.12.0/24 list=novpn
 add address=110.152.0.0/14 list=novpn
 add address=110.156.0.0/15 list=novpn
 add address=110.166.0.0/15 list=novpn
-add address=110.172.200.0/21 list=novpn
 add address=110.173.8.0/21 list=novpn
 add address=110.173.16.0/20 list=novpn
 add address=110.173.32.0/20 list=novpn
@@ -1865,9 +1862,9 @@ add address=114.112.136.0/21 list=novpn
 add address=114.112.144.0/21 list=novpn
 add address=114.112.200.0/21 list=novpn
 add address=114.112.208.0/20 list=novpn
-add address=114.113.64.0/22 list=novpn
+add address=114.113.66.0/24 list=novpn
 add address=114.113.88.0/21 list=novpn
-add address=114.113.112.0/20 list=novpn
+add address=114.113.120.0/21 list=novpn
 add address=114.113.144.0/20 list=novpn
 add address=114.113.196.0/22 list=novpn
 add address=114.113.200.0/24 list=novpn
@@ -3189,9 +3186,7 @@ add address=180.184.160.0/20 list=novpn
 add address=180.184.176.0/21 list=novpn
 add address=180.184.184.0/22 list=novpn
 add address=180.184.192.0/18 list=novpn
-add address=180.186.38.0/23 list=novpn
-add address=180.186.40.0/22 list=novpn
-add address=180.186.44.0/24 list=novpn
+add address=180.186.38.0/24 list=novpn
 add address=180.188.16.0/20 list=novpn
 add address=180.188.32.0/20 list=novpn
 add address=180.200.252.0/22 list=novpn
