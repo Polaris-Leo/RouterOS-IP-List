@@ -1203,7 +1203,7 @@ add address=103.96.8.0/22 list=cn
 add address=103.96.214.0/23 list=cn
 add address=103.96.224.0/23 list=cn
 add address=103.97.60.0/24 list=cn
-add address=103.97.112.0/23 list=cn
+add address=103.97.112.0/22 list=cn
 add address=103.97.144.0/22 list=cn
 add address=103.97.175.0/24 list=cn
 add address=103.98.44.0/22 list=cn
@@ -2985,6 +2985,7 @@ add address=161.163.28.0/23 list=cn
 add address=161.189.0.0/16 list=cn
 add address=161.207.0.0/16 list=cn
 add address=162.4.136.0/23 list=cn
+add address=162.4.168.0/24 list=cn
 add address=162.14.0.0/16 list=cn
 add address=162.105.0.0/16 list=cn
 add address=162.128.248.0/24 list=cn

@@ -456,7 +456,7 @@ add address=103.93.204.0/22 list=telecom
 add address=103.96.214.0/23 list=telecom
 add address=103.96.224.0/23 list=telecom
 add address=103.97.60.0/24 list=telecom
-add address=103.97.112.0/23 list=telecom
+add address=103.97.112.0/22 list=telecom
 add address=103.97.144.0/22 list=telecom
 add address=103.98.220.0/22 list=telecom
 add address=103.101.124.0/23 list=telecom
@@ -1229,6 +1229,7 @@ add address=160.202.212.0/22 list=telecom
 add address=160.250.84.0/23 list=telecom
 add address=161.207.8.0/22 list=telecom
 add address=161.207.16.0/24 list=telecom
+add address=162.4.168.0/24 list=telecom
 add address=163.47.4.0/22 list=telecom
 add address=163.53.45.0/24 list=telecom
 add address=163.53.60.0/22 list=telecom
