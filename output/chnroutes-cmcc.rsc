@@ -15,10 +15,11 @@ add address=43.226.236.0/24 list=cmcc
 add address=43.228.116.0/22 list=cmcc
 add address=43.231.32.0/22 list=cmcc
 add address=43.239.172.0/23 list=cmcc
+add address=43.240.0.0/22 list=cmcc
 add address=43.240.72.0/22 list=cmcc
 add address=43.240.156.0/23 list=cmcc
 add address=43.241.16.0/23 list=cmcc
-add address=43.241.49.0/24 list=cmcc
+add address=43.241.48.0/23 list=cmcc
 add address=43.241.50.0/24 list=cmcc
 add address=43.243.12.0/22 list=cmcc
 add address=43.243.128.0/22 list=cmcc
@@ -82,8 +83,7 @@ add address=103.19.232.0/22 list=cmcc
 add address=103.20.112.0/22 list=cmcc
 add address=103.21.176.0/22 list=cmcc
 add address=103.35.104.0/22 list=cmcc
-add address=103.37.44.0/24 list=cmcc
-add address=103.37.47.0/24 list=cmcc
+add address=103.37.44.0/22 list=cmcc
 add address=103.37.72.0/24 list=cmcc
 add address=103.40.12.0/22 list=cmcc
 add address=103.40.192.0/23 list=cmcc
@@ -217,7 +217,6 @@ add address=124.250.120.0/23 list=cmcc
 add address=124.250.128.0/17 list=cmcc
 add address=124.251.0.0/19 list=cmcc
 add address=124.251.56.0/22 list=cmcc
-add address=124.251.126.0/23 list=cmcc
 add address=124.251.128.0/17 list=cmcc
 add address=125.254.128.0/19 list=cmcc
 add address=125.254.160.0/21 list=cmcc

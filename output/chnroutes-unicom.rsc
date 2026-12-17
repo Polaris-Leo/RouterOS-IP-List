@@ -390,7 +390,6 @@ add address=103.192.212.0/22 list=unicom
 add address=103.193.188.0/22 list=unicom
 add address=103.193.192.0/22 list=unicom
 add address=103.196.88.0/21 list=unicom
-add address=103.198.60.0/22 list=unicom
 add address=103.200.220.0/24 list=unicom
 add address=103.200.222.0/23 list=unicom
 add address=103.200.224.0/24 list=unicom
@@ -1156,15 +1155,7 @@ add address=211.101.192.0/20 list=unicom
 add address=211.101.240.0/22 list=unicom
 add address=211.102.128.0/18 list=unicom
 add address=211.103.128.0/17 list=unicom
-add address=211.144.9.0/24 list=unicom
-add address=211.144.10.0/24 list=unicom
-add address=211.144.12.0/22 list=unicom
-add address=211.144.16.0/22 list=unicom
-add address=211.144.20.0/24 list=unicom
-add address=211.144.22.0/24 list=unicom
-add address=211.144.24.0/24 list=unicom
-add address=211.144.27.0/24 list=unicom
-add address=211.144.28.0/23 list=unicom
+add address=211.144.0.0/19 list=unicom
 add address=211.144.192.0/20 list=unicom
 add address=211.144.224.0/19 list=unicom
 add address=211.145.0.0/18 list=unicom
