@@ -21,6 +21,8 @@ add address=43.240.156.0/23 list=cmcc
 add address=43.241.16.0/23 list=cmcc
 add address=43.241.48.0/23 list=cmcc
 add address=43.241.50.0/24 list=cmcc
+add address=43.241.168.0/21 list=cmcc
+add address=43.241.176.0/22 list=cmcc
 add address=43.243.12.0/22 list=cmcc
 add address=43.243.128.0/22 list=cmcc
 add address=43.248.96.0/21 list=cmcc

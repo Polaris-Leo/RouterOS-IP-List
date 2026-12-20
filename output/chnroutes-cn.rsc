@@ -275,9 +275,7 @@ add address=43.109.206.0/23 list=cn
 add address=43.109.208.0/20 list=cn
 add address=43.109.224.0/22 list=cn
 add address=43.109.228.0/23 list=cn
-add address=43.109.232.0/22 list=cn
-add address=43.109.236.0/23 list=cn
-add address=43.109.238.0/24 list=cn
+add address=43.109.232.0/21 list=cn
 add address=43.116.128.0/20 list=cn
 add address=43.136.0.0/13 list=cn
 add address=43.144.0.0/15 list=cn
@@ -366,7 +364,8 @@ add address=43.240.216.0/21 list=cn
 add address=43.241.16.0/22 list=cn
 add address=43.241.48.0/22 list=cn
 add address=43.241.76.0/22 list=cn
-add address=43.241.180.0/22 list=cn
+add address=43.241.168.0/21 list=cn
+add address=43.241.176.0/21 list=cn
 add address=43.241.208.0/20 list=cn
 add address=43.241.224.0/20 list=cn
 add address=43.241.240.0/22 list=cn
@@ -456,6 +455,7 @@ add address=43.255.184.0/22 list=cn
 add address=43.255.192.0/22 list=cn
 add address=43.255.200.0/22 list=cn
 add address=43.255.224.0/22 list=cn
+add address=44.29.0.0/24 list=cn
 add address=44.30.120.0/24 list=cn
 add address=44.30.131.0/24 list=cn
 add address=44.30.149.0/24 list=cn
@@ -1367,6 +1367,7 @@ add address=103.196.88.0/21 list=cn
 add address=103.197.0.0/22 list=cn
 add address=103.197.180.0/22 list=cn
 add address=103.197.228.0/22 list=cn
+add address=103.198.60.0/23 list=cn
 add address=103.198.124.0/22 list=cn
 add address=103.200.136.0/21 list=cn
 add address=103.200.144.0/21 list=cn
@@ -2894,7 +2895,9 @@ add address=155.102.44.0/22 list=cn
 add address=155.102.49.0/24 list=cn
 add address=155.102.50.0/23 list=cn
 add address=155.102.52.0/22 list=cn
-add address=155.102.56.0/21 list=cn
+add address=155.102.57.0/24 list=cn
+add address=155.102.58.0/23 list=cn
+add address=155.102.60.0/22 list=cn
 add address=155.102.64.0/23 list=cn
 add address=155.102.68.0/23 list=cn
 add address=155.102.70.0/24 list=cn
@@ -2937,6 +2940,7 @@ add address=155.102.220.0/23 list=cn
 add address=155.102.223.0/24 list=cn
 add address=155.102.224.0/19 list=cn
 add address=155.126.176.0/23 list=cn
+add address=156.9.202.0/24 list=cn
 add address=156.59.108.0/24 list=cn
 add address=156.107.160.0/23 list=cn
 add address=156.107.170.0/24 list=cn
@@ -3020,7 +3024,7 @@ add address=163.181.48.0/21 list=cn
 add address=163.181.56.0/24 list=cn
 add address=163.181.60.0/23 list=cn
 add address=163.181.63.0/24 list=cn
-add address=163.181.66.0/23 list=cn
+add address=163.181.67.0/24 list=cn
 add address=163.181.71.0/24 list=cn
 add address=163.181.72.0/23 list=cn
 add address=163.181.74.0/24 list=cn
