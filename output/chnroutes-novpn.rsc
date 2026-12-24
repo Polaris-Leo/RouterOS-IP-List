@@ -276,6 +276,7 @@ add address=43.109.208.0/20 list=novpn
 add address=43.109.224.0/22 list=novpn
 add address=43.109.228.0/23 list=novpn
 add address=43.109.232.0/21 list=novpn
+add address=43.109.240.0/24 list=novpn
 add address=43.109.244.0/22 list=novpn
 add address=43.116.128.0/20 list=novpn
 add address=43.136.0.0/13 list=novpn
